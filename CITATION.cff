@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "veracle: honest numbers from LLM judges"
+type: software
+authors:
+  - family-names: Imanov
+    given-names: Yunus
+    email: yunus.imanov.fz@student.aztu.edu.az
+    affiliation: >-
+      Department of Engineering Mathematics and Artificial Intelligence,
+      Azerbaijan Technical University, Baku, Azerbaijan
+version: 0.1.0
+date-released: 2026-12-04
+license: MPL-2.0
+repository-code: "https://github.com/yunusimanov/veracle"
+url: "https://yunusimanov.github.io/veracle"
+abstract: >-
+  veracle is a Python library for statistically sound evaluation with LLM
+  judges. It estimates the judge's sensitivity and specificity from a small
+  human audit, corrects evaluation results for the judge's measurement
+  error, propagates the uncertainty of the audit into the final interval
+  with the delta method or a cluster bootstrap, and turns results into
+  pass, fail or inconclusive decisions with controlled error rates.
+keywords:
+  - LLM as a judge
+  - AI evaluation
+  - measurement error
+  - misclassification
+  - Rogan-Gladen
+  - bootstrap
+  - multiple testing
