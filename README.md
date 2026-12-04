@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/yunusimanov/veracle/actions/workflows/ci.yml/badge.svg)](https://github.com/yunusimanov/veracle/actions/workflows/ci.yml)
 [![Docs](https://github.com/yunusimanov/veracle/actions/workflows/docs.yml/badge.svg)](https://yunusimanov.github.io/veracle)
+[![PyPI](https://img.shields.io/pypi/v/veracle?label=PyPI&color=blue&style=flat)](https://pypi.org/project/veracle/)
+[![Python](https://img.shields.io/pypi/pyversions/veracle?label=Python&style=flat&cacheSeconds=86400)](https://pypi.org/project/veracle/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-blue.svg)](LICENSE)
 
 **Honest numbers from LLM judges.**
